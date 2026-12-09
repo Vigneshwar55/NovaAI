@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaAI - Personal AI Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+        <h2>✦ NovaAI</h2>
+
+        <button id="newChat" class="new-chat">
+            + New Chat
+        </button>
+
+        <h3>Conversation History</h3>
+        <div id="history"></div>
+
+        <div class="sidebar-bottom">
+            <button id="clearChat">Clear Chat</button>
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header class="topbar">
+            <h3>NovaAI Assistant</h3>
+            <span class="status">● Online</span>
+        </header>
+
+        <section id="chatMessages" class="chat-messages">
+
+            <div class="welcome" id="welcome">
+                <h1>How can I help you today?</h1>
+                <p>Ask anything or upload a PDF to get started.</p>
+            </div>
+
+        </section>
+
+        <div class="typing" id="typing">
+            NovaAI is thinking...
+        </div>
+
+        <div class="document-info" id="documentInfo"></div>
+
+        <form id="chatForm" class="chat-form">
+
+            <input
+                type="file"
+                id="pdfInput"
+                accept=".pdf,application/pdf"
+                hidden
+            >
+
+            <button type="button" id="uploadButton"
+                class="upload-button" title="Upload PDF">
+                📎
+            </button>
+
+            <textarea
+                id="messageInput"
+                placeholder="Message NovaAI..."
+                rows="1"
+                required
+            ></textarea>
+
+            <button type="submit" id="sendButton">
+                ↑
+            </button>
+
+        </form>
+
+        <p class="disclaimer">
+            NovaAI can make mistakes. Verify important information.
+        </p>
+
+    </main>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
